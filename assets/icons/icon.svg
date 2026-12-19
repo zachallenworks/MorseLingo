@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MorseLingo app icon — Dot the raven">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9c4a6b"/>
+      <stop offset="1" stop-color="#506274"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="16" y="16" width="480" height="480" rx="112"/></clipPath>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <path d="M202 428L166 508l66-28 24 40 24-40 66 28-36-80Z" fill="#171e26"/>
+    <path d="M166 228c-44 60-52 140-32 208 9 24 38 30 54 12 18-20 20-62 12-110-6-36-17-72-34-110Z" fill="#171e26"/>
+    <path d="M346 228c44 60 52 140 32 208-9 24-38 30-54 12-18-20-20-62-12-110 6-36 17-72 34-110Z" fill="#171e26"/>
+    <path d="M256 52C202 52 162 102 158 178c-4 66 10 108 6 168-4 66 38 116 92 116s96-50 92-116c-4-60 10-102 6-168-4-76-44-126-98-126Z" fill="#232b36"/>
+    <path d="M196 282l20 28 20-24 20 30 20-30 20 24 20-28-12 48-26-20-22 28-22-28-26 20Z" fill="#171e26"/>
+    <path d="M212 352c16 16 28 22 44 22s28-6 44-22M206 390c18 16 32 23 50 23s32-7 50-23" fill="none" stroke="#3d4856" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="204" cy="190" r="23" fill="#e0952b"/>
+    <circle cx="308" cy="190" r="23" fill="#e0952b"/>
+    <circle cx="208" cy="188" r="11.5" fill="#101318"/>
+    <circle cx="304" cy="188" r="11.5" fill="#101318"/>
+    <circle cx="200" cy="183" r="4" fill="#ffffff"/>
+    <circle cx="300" cy="183" r="4" fill="#ffffff"/>
+    <path d="M224 214c18-9 46-9 64 0l-10 44c-4 14-12 22-22 23-10-1-18-9-22-23Z" fill="#101318" stroke="#454f5e" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M256 218v48" stroke="#454f5e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M232 210l-9-15M256 206v-17M280 210l9-15" stroke="#101318" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

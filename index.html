@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MorseLingo — Learn Morse code, one beep at a time</title>
+  <meta name="description" content="MorseLingo teaches International Morse code with bite-sized, gamified lessons — listen, read, build and tap real CW signals. Free, no account needed.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="color-scheme" content="light dark">
+  <meta name="application-name" content="MorseLingo">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MorseLingo">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+
+  <!-- DIN Next Rounded loads from the local system font; Nunito is preloaded as the bundled fallback -->
+  <link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="views.css">
+  <link rel="stylesheet" href="lesson.css">
+  <link rel="stylesheet" href="onboard.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside id="sidebar" class="sidebar" aria-label="Sidebar"></aside>
+    <div class="app-body">
+      <header id="topbar" class="topbar"></header>
+      <main id="appContent" class="app-content">
+        <div id="viewRoot" class="view-root"></div>
+        <aside id="rightRail" class="right-rail" aria-label="Course overview"></aside>
+      </main>
+    </div>
+  </div>
+
+  <nav id="bottomNav" class="bottom-nav" aria-label="Bottom navigation"></nav>
+
+  <div id="onboarding" class="onboarding hidden"></div>
+  <div id="lessonRoot" class="lesson-root hidden"></div>
+  <div id="flyRaven" class="fly-raven hidden"></div>
+  <div id="pageTransition" class="page-transition hidden" aria-hidden="true"><div class="page-transition-scene"></div><div class="page-transition-raven"></div><div class="page-transition-caption"></div></div>
+  <div id="modalRoot" class="modal-root hidden"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="confettiRoot" class="confetti-root" aria-hidden="true"></div>
+
+  <noscript>
+    <div style="padding:40px;text-align:center;font-family:sans-serif">
+      <h1>MorseLingo needs JavaScript</h1>
+      <p>Please enable JavaScript in your browser to start learning Morse code.</p>
+    </div>
+  </noscript>
+
+  <script src="content-data.js"></script>
+  <script src="content-engine.js"></script>
+  <script src="icons.js"></script>
+  <script src="art.js"></script>
+  <script src="audio.js"></script>
+  <script src="core.js"></script>
+  <script src="lesson.js"></script>
+  <script src="views.js"></script>
+  <script src="onboarding.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
